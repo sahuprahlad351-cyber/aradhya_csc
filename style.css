@@ -485,7 +485,7 @@ footer {
 .image-placeholder {
     height: 280px;
     /* 💡 Replace this URL with your actual image path */
-    background: url('./photo/aradhya\ INFO.png.jpeg') center center/cover no-repeat;
+    background: url('../photo/aradhya\ INFO.png.jpeg') center center/cover no-repeat;
 
     background-color: #e0f7fa;
     border: 3px solid #007bff;
@@ -1186,3 +1186,4 @@ footer {
 
 .delay-1 { animation-delay: 0.3s; opacity: 0; }
 .delay-2 { animation-delay: 0.6s; opacity: 0; }
+
